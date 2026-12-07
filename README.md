@@ -1,101 +1,21 @@
-🧠 LangChain – Chat With Your Data
+# LangChain: Chat with Your Data (course notebooks)
 
+My working notebooks from the DeepLearning.AI short course **[LangChain: Chat with Your Data](https://www.deeplearning.ai/short-courses/langchain-chat-with-your-data/)** by Harrison Chase. The course material and sample documents belong to DeepLearning.AI and LangChain; see [COURSE_README.md](COURSE_README.md) and [COURSE_LICENSE](COURSE_LICENSE).
 
+## What I practised (Retrieval-Augmented Generation)
+| Notebook | Topic |
+|---|---|
+| `L1-Document_loading.ipynb` | Loading PDFs, web pages, Notion exports |
+| `L2-Document_splitting.ipynb` | Character / token / recursive splitters, chunk size and overlap |
+| `L3-Vectorstores_and_Embeddings.ipynb` | Embeddings and a vector store |
+| `L4-Retrieval.ipynb` | Similarity search, MMR, self-query, compression |
+| `L5-Question_answering.ipynb` | RetrievalQA chains (stuff, map-reduce, refine) |
+| `L6-Chat.ipynb` | Conversational retrieval with memory |
 
-This project enables users to chat with their own data using natural language, powered by LangChain, LLMs, and vector search engines like FAISS or ChromaDB. Upload documents and ask questions to receive intelligent, context-aware answers.
+`docs/` holds the course's sample documents.
 
-🔍 Key Features
-🔗 LangChain-powered document QA
+## Tech
+Python · LangChain · OpenAI API · vector stores · Jupyter
 
-📄 Supports PDF, CSV, and TXT files
-
-🧠 Embedding-based vector search for semantic retrieval
-
-💬 LLM-based responses (OpenAI, HuggingFace, etc.)
-
-🖥️ Streamlit web UI (optional)
-
-🌐 Local or API-based deployment
-
-📦 Tech Stack
-Python 3.10+
-
-LangChain
-
-FAISS or ChromaDB
-
-OpenAI or any LLM backend
-
-Streamlit (optional for UI)
-
-[PyPDF2 / pandas / tiktoken / sentence-transformers]* depending on the file type support
-
-🗂️ Project Structure
-python
-Copy
-Edit
-Langchain-Chat-with-your-data-main/
-├── app.py                   # Main Streamlit or CLI application
-├── data/                    # Folder to store uploaded documents
-├── vectorstore/             # Vector DB (FAISS/Chroma/others)
-├── chains/                  # LangChain logic
-├── utils/                   # Helpers (text splitting, loaders)
-├── requirements.txt         # Required Python packages
-└── README.md                # Project documentation
-⚙️ Setup Instructions
-Clone the repository:
-
-bash
-Copy
-Edit
-git clone https://github.com/yourusername/Langchain-Chat-with-your-data-main.git
-cd Langchain-Chat-with-your-data-main
-Install dependencies:
-
-bash
-Copy
-Edit
-pip install -r requirements.txt
-Configure your environment (API Keys, etc):
-
-Create a .env file with:
-
-ini
-Copy
-Edit
-OPENAI_API_KEY=your_openai_key
-Run the app (Streamlit):
-
-bash
-Copy
-Edit
-streamlit run app.py
-📄 Supported File Types
-Format	Support
-.pdf	✅ via PyPDF2 or pdfplumber
-.csv	✅ via pandas
-.txt	✅ built-in
-
-💬 Example Interaction
-User: "What are the key takeaways from the Q1 report?"
-Bot: "The company saw a 15% revenue increase, with net profit rising to $4.2M..."
-
-🔐 Optional Integrations
-🔎 ChromaDB / FAISS / Weaviate / Pinecone for vector storage
-
-🧠 OpenAI / Cohere / HuggingFace models for language generation
-
-📁 Local document loader or cloud-based ingestion
-
-✍️ Contributing
-Fork the project
-
-Create a branch (git checkout -b new-feature)
-
-Make your changes
-
-Submit a PR
-
-📜 License
-This project is licensed under the MIT License.
-
+## Run it
+Open the notebooks in Jupyter or Colab and set your own `OPENAI_API_KEY`.
